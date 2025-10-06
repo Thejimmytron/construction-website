@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundra - Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="construction.js"></script>
+</head>
+<body>
+
+  <ul class="topmenu" id="topmenu">
+    <li><img src="images/websitelogosmall.png" alt="logo" class="logo"></li>
+    <li><a href="constructionhomepagev2.html">Home</a></li>
+    <li><a href="servicespagev2.html" class="active">Services</a></li>
+    <li><a href="contacts.html">Contacts</a></li>
+    <li class="popbtn" onclick="openpopup()">Change language</li>
+  </ul>
+
+
+  <section class="services">
+  <h1 id="servicesTitle" class="servicesTitle">Our Services</h1>
+    <div class="card-container">
+      <div class="card" onclick="location.href='resconstruction.html'">
+        <img src="images/bary.png" alt="Residential Construction">
+        <h3 id="card1Title" class="card1Title">Residential Construction</h3>
+        <p id="card1Desc" class="card1Desc">From dinosaurs to nest these are the projects</p>
+      </div>
+      <div class="card">
+        <img src="images/bary3.png" alt="Commercial Projects">
+        <h3 id="card2Title" class="card2Title">Commercial Projects</h3>
+        <p id="card2Desc" class="card2Desc">Rawring projects</p>
+      </div>
+      <div class="card">
+        <img src="images/bary2.png" alt="Renovations">
+        <h3 id="card3Title" class="card3Title">Renovations</h3>
+        <p id="card3Desc" class="card3Desc">Transforming the past into the present</p>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <div class="popup" id="popup">
+          <img src="images/bary.png" alt="">
+          <h2>What language do you want to change to?</h2>
+          
+            <div style="margin: 20px 0;">
+              <button type="button" class="popbtn" onclick="changeLanguage('en')">English</button>
+              <button type="button" class="popbtn" onclick="changeLanguage('mi')">Māori</button>
+              <button type="button" class="popbtn" onclick="changeLanguage('es')">Spanish</button>
+            </div>
+          
+          <button type="button" class="popbtn" onclick="closepopup()" >OK</button>
+  </div> 
+  <footer>
+  <h3 id="footerTitle">Foundra</h3>
+  <p id="footerDesc">&copy; 2025 Foundra. All rights are not reserved.</p>
+  </footer>
+</body>
+</html>

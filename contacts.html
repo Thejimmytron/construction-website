@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundra - Contact Us</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="construction.js"></script>
+</head>
+<body>
+  
+  <ul class="topmenu" id="topmenu">
+    <li><img src="images/websitelogosmall.png" alt="logo" class="logo"></li>
+    <li><a href="constructionhomepagev2.html">Home</a></li>
+    <li><a href="servicespagev2.html">Services</a></li>
+    <li><a href="contacts.html" class="active">Contacts</a></li>
+    <li class="popbtn" onclick="openpopup()">Change language</li>
+  </ul>
+
+  <section class="services">
+  <h1 id="contactTitle">Contact Us</h1>
+  <p id="contactDesc">We’d love to hear from you. Fill out the form below or visit our office.</p>
+    
+    <div class="card-container">
+      <div class="card" style="flex:1; max-width:500px;">
+  <h3 id="formTitle">Get in Touch</h3>
+        <form>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" style="width:100%; padding:10px; margin:10px 0;"><br>
+
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" style="width:100%; padding:10px; margin:10px 0;"><br>
+
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="5" style="width:100%; padding:10px; margin:10px 0;"></textarea><br>
+        </form>
+        <button type="submit" class="popbtn" onclick="openpopup2()">Submit</button>
+          
+      </div>
+      
+      <div class="card" style="flex:1; max-width:500px;">
+  <h3 id="visitTitle">Visit Us</h3>
+        <p>that Street<br>this city, that building</p>
+        <p><strong>Phone:</strong> +64 6767 6767</p>
+        <p><strong>Email:</strong> info@foundra.com</p>
+        <div style="margin-top:15px;">
+        
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6398.748900383645!2d174.7375538756399!3d-36.689538872278845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d3ae633fffe7d%3A0xd2f54b78b4b5fdc0!2sLong%20Bay%20College!5e0!3m2!1sen!2snz!4v1755458652871!5m2!1sen!2snz" 
+            width="450" 
+            height="250" 
+            style="border:0; border-radius:8px;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      
+      </div>
+      <div class="popup2" id="popup2">
+            <img src="images/bary.png" alt="">
+            <h2>Thank You!</h2>
+            <p>Your Details has been Successfully Submitted. Thanks!</p>
+            <button type="button" class="popbtn" onclick="closepopup2()" >OK</button>
+      </div> 
+    </div>
+  </section>
+
+  <div class="popup" id="popup">
+          <img src="images/bary.png" alt="">
+          <h2>What language do you want to change to?</h2>
+          
+            <div style="margin: 20px 0;">
+              <button type="button" class="popbtn" onclick="changeLanguage('en')">English</button>
+              <button type="button" class="popbtn" onclick="changeLanguage('mi')">Māori</button>
+              <button type="button" class="popbtn" onclick="changeLanguage('es')">Spanish</button>
+            </div>
+          
+          <button type="button" class="popbtn" onclick="closepopup()" >OK</button>
+  </div> 
+  <footer>
+  <h3 id="footerTitle">Foundra</h3>
+  <p id="footerDesc">&copy; 2025 Foundra. All rights are not reserved.</p>
+  </footer>
+</body>
+</html>

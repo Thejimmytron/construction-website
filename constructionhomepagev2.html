@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundra - Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="construction.js"></script>
+</head>
+<body>
+
+  <ul class="topmenu" id="topmenu">
+    <li><img src="images/websitelogosmall.png" alt="logo" class="logo"></li>
+    <li><a href="constructionhomepagev2.html" class="active">Home</a></li>
+    <li><a href="servicespagev2.html">Services</a></li>
+    <li><a href="contacts.html">Contacts</a></li>
+    <li class="popbtn" onclick="openpopup()">Change language</li>
+  </ul>
+
+
+  <section class="hero">
+    <h1>Form, Force, Foundra</h1>
+    <p>Your trusted homie in construction and design</p>
+    <a href="servicespagev2.html" class="btn-primary">View Our Services</a>
+  </section>
+
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      At Foundra, we’ve been delivering high-quality building solutions 
+      for over 2000000 years. From residential projects to large-scale developments, 
+      our team is committed to excellence, innovation, and customer satisfaction.
+    </p>
+  </section>
+
+
+  <section id="gallery">
+    <h2>dino stuff</h2>
+    <div class="gallery-grid">
+      <img src="images/bary4.png" alt="Dino Project 1">
+      <img src="images/bary3.png" alt="Dino Project 2">
+      <img src="images/bary2.png" alt="Dino Project 3">
+      <img src="images/bary.png" alt="Dino Project 4">
+    </div>
+  </section>
+
+
+  <section class="contacting">
+    <h2>Ready to start your project?</h2>
+    <p>Contact us today and let’s build something amazing together.</p>
+    <a href="contacts.html" class="btn-primary">Get in Touch</a>
+  </section>
+
+  <div class="popup" id="popup">
+          <img src="images/bary.png" alt="">
+          <h2>What language do you want to change to?</h2>
+          
+            <div style="margin: 20px 0;">
+              <button type="button" class="popbtn" onclick="changeLanguage('en')">English</button>
+              <button type="button" class="popbtn" onclick="changeLanguage('mi')">Māori</button>
+              <button type="button" class="popbtn" onclick="changeLanguage('es')">Spanish</button>
+            </div>
+          
+          <button type="button" class="popbtn" onclick="closepopup()" >OK</button>
+  </div> 
+  <footer>
+    <h3>Form Force Foundra</h3>
+    <p>&copy; 2025 Foundra. All rights are not reserved.</p>
+  </footer>
+  
+</body>
+</html>
